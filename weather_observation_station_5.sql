@@ -1,0 +1,1 @@
+select city, length(city) from (select city from station order by length(city) asc, city fetch first 1 row only) union all select city, length(city) from (select city from station order by length(city) desc, city fetch first 1 row only);
